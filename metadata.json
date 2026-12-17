@@ -1,0 +1,6 @@
+{
+  "name": "TUTOR AI - Grade 11 Study Companion",
+  "description": "Mobile-first study companion for Ethiopian Grade 11 students featuring numbered bilingual study notes and an AI Digital Teacher in English and Amharic.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
